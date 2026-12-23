@@ -22,8 +22,11 @@
             //int count = FindSymbolCount("School", 'o');
             //Console.WriteLine(count);
 
-            int[] arr = { 1, 2, 9, -2, 10, 121 };
-            Console.WriteLine(Min(arr));
+            //int[] arr = { 1, 2, 9, -2, 10, 121 };
+            //Console.WriteLine(Min(arr));
+
+            Console.WriteLine(Min(1, 2, -4, 8, 90));
+            //params metoda gonderdiyimiz qiymetleri arraya yigir
         }
 
         //static void SayHiByCount()
@@ -50,12 +53,23 @@
         //    return count;
         //}
 
-        static int Min(int[] arr)
+        //static int Min(int[] arr)
+        //{
+        //    int min =arr[0];
+        //    for (int i = 0; i < arr.Length; i++)
+        //    {
+        //        if(min>arr[i])
+        //            min = arr[i];
+        //    }
+        //    return min;
+        //}
+
+        static int Min(params int[] arr)
         {
-            int min =arr[0];
+            int min = arr[0];
             for (int i = 0; i < arr.Length; i++)
             {
-                if(min>arr[i])
+                if (min > arr[i])
                     min = arr[i];
             }
             return min;
