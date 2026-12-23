@@ -19,8 +19,11 @@
 
             //SayHiByCount();
 
-            int count = FindSymbolCount("School", 'o');
-            Console.WriteLine(count);
+            //int count = FindSymbolCount("School", 'o');
+            //Console.WriteLine(count);
+
+            int[] arr = { 1, 2, 9, -2, 10, 121 };
+            Console.WriteLine(Min(arr));
         }
 
         //static void SayHiByCount()
@@ -33,18 +36,29 @@
         //    }
         //}
 
-        static int FindSymbolCount(string text,char sym)
+        //static int FindSymbolCount(string text,char sym)
+        //{
+        //    //burda char=='a' (meselen) yaza da bilerik, onda methodu cagiranda char gondermesek, default olaraq a-ni axtarir
+        //    int count = 0;
+        //    char search = char.ToLower(sym);
+        //    for (int i = 0; i < text.Length; i++)
+        //    {
+        //        if (text[i] == search || text[i] == char.ToUpper(search))
+        //            count++;
+
+        //    }
+        //    return count;
+        //}
+
+        static int Min(int[] arr)
         {
-            //burda char=='a' (meselen) yaza da bilerik, onda methodu cagiranda char gondermesek, default olaraq a-ni axtarir
-            int count = 0;
-            char search = char.ToLower(sym);
-            for (int i = 0; i < text.Length; i++)
+            int min =arr[0];
+            for (int i = 0; i < arr.Length; i++)
             {
-                if (text[i] == search || text[i] == char.ToUpper(search))
-                    count++;
-                
+                if(min>arr[i])
+                    min = arr[i];
             }
-            return count;
+            return min;
         }
     }
 }
