@@ -14,18 +14,37 @@
             //        count++;
             //}
             //Console.WriteLine(count);
-            ////finds the count of 'a' sybol in the input
-            SayHiByCount();
+            ////finds the count of 'a' symbol in the input
+
+
+            //SayHiByCount();
+
+            int count = FindSymbolCount("School", 'o');
+            Console.WriteLine(count);
         }
 
-        static void SayHiByCount()
+        //static void SayHiByCount()
+        //{
+        //    string input=Console.ReadLine() ;
+        //    int count=Convert.ToInt32(input);
+        //    for(int i = 1; i <= count; i++)
+        //    {
+        //        Console.WriteLine("Hi");
+        //    }
+        //}
+
+        static int FindSymbolCount(string text,char sym)
         {
-            string input=Console.ReadLine() ;
-            int count=Convert.ToInt32(input);
-            for(int i = 1; i <= count; i++)
+            //burda char=='a' (meselen) yaza da bilerik, onda methodu cagiranda char gondermesek, default olaraq a-ni axtarir
+            int count = 0;
+            char search = char.ToLower(sym);
+            for (int i = 0; i < text.Length; i++)
             {
-                Console.WriteLine("Hi");
+                if (text[i] == search || text[i] == char.ToUpper(search))
+                    count++;
+                
             }
+            return count;
         }
     }
 }
